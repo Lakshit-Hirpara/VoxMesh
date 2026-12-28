@@ -1,0 +1,6 @@
+{
+  "name": "VoxMesh",
+  "description": "Zero-internet local Wi-Fi walkie-talkie and tactical mesh intercom for Industry 5.0 factories, campuses, and disaster zones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">VoxMesh</string>
+    <string name="app_tagline">Zero-Internet Tactical LAN Intercom</string>
+    <string name="nav_radio">Radio</string>
+    <string name="nav_radar">Radar</string>
+    <string name="nav_comms">Comms</string>
+    <string name="nav_channels">Channels</string>
+    <string name="nav_profile">Operator</string>
+    <string name="status_offline_ready">OFFLINE LAN READY</string>
+    <string name="status_no_wifi">NO WI-FI LINK</string>
+    <string name="ptt_hold">HOLD TO TALK</string>
+    <string name="ptt_latch">TAP TO TALK</string>
+    <string name="ptt_transmitting">TRANSMITTING</string>
+    <string name="ptt_receiving">INCOMING RX</string>
+    <string name="sos_label">SOS ALL-CALL</string>
+    <string name="cd_app_logo">VoxMesh emblem</string>
+    <string name="cd_onboarding_hero">Local Wi-Fi mesh network illustration</string>
+    <string name="cd_radar_empty">Tactical radar illustration</string>
+    <string name="cd_operator_banner">Operator card header background</string>
+</resources>
